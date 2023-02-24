@@ -1,4 +1,4 @@
-# _Task 2 : Username and Password _
+# _Task 2 : Username and Password_ 
 ## _Description :_
 1. Get the username and password as inputs from the user.
 2. The password input provided should be hidden and replaced with *
